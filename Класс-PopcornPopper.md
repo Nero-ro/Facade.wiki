@@ -1,5 +1,10 @@
-### Класс PopcornPopper
+## Класс PopcornPopper
 
+### Класс  PopcornPopper содержит следующие методы:
+* on()
+* off()
+* pop()
+* toString()
 
 ### Полный код Класса PopcornPopper (.h): 
 
