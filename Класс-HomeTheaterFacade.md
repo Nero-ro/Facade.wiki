@@ -16,6 +16,7 @@
 
 --------------------------------------------------------------------------------------------------------------------------
 
+
 > #include <QString>
 > #include <iostream>
 > #include "amplifier.h"
@@ -27,11 +28,15 @@
 > #include "popcornpopper.h"
 > #include "theaterlights.h"
 
+
 > using namespace std;
 
 > class HomeTheaterFacade
+
 > {
+
 > private:
+
 >     Amplifier *amp;
 >     Tuner *tuner;
 >     DvdPlayer *dvd;
@@ -42,13 +47,16 @@
 >     PopcornPopper *popper;
 
 > public:
+
 >     HomeTheaterFacade(Amplifier*,Tuner*,DvdPlayer*,CdPlayer*,Projector*,TheaterLights*,Screen*,PopcornPopper*);
+
 >     void watchMovie(QString movie);
 >     void endMovie();
 >     void listenToCd(QString cdTitle);
 >     void endCd();
 >     void listenToRadio(double frequency);
 >     void endRadio();
+
 > };
 
 --------------------------------------------------------------------------------------------------------------------------
@@ -57,8 +65,10 @@
 > #include "hometheaterfacade.h"
 
 > HomeTheaterFacade::HomeTheaterFacade(Amplifier *amp,Tuner *tuner,DvdPlayer *dvd,
+
 >                                      CdPlayer *cd,Projector *projector,TheaterLights *lights,
 >                                      Screen *screen,PopcornPopper *popper)
+
 > {
 
 >     this->amp = amp;
@@ -69,6 +79,7 @@
 >     this->screen = screen;
 >     this->lights = lights;
 >     this->popper = popper;
+
 > }
 
 > void HomeTheaterFacade::watchMovie(QString movie) {
@@ -86,9 +97,11 @@
 >     amp->setVolume(5);
 >     dvd->on();
 >     dvd->play(movie);
+
 > }
 
 > void HomeTheaterFacade::endMovie() {
+
 >     cout << "Shutting movie theater down..." << endl;
 >     popper->off();
 >     lights->on();
@@ -98,9 +111,11 @@
 >     dvd->stop();
 >     dvd->eject();
 >     dvd->off();
+
 > }
 
 > void HomeTheaterFacade::listenToCd(QString cdTitle) {
+
 >     cout << "Get ready for an audiopile experence..." << endl;
 >     lights->on();
 >     amp->on();
@@ -113,11 +128,13 @@
 > }
 
 > void HomeTheaterFacade::endCd() {
+
 >     cout << "Shutting down cd->.." << endl;
 >     amp->off();
 >     amp->setCd(cd);
 >     cd->eject();
 >     cd->off();
+
 > }
 
 > void HomeTheaterFacade::listenToRadio(double frequency) {
@@ -132,6 +149,7 @@
 > }
 
 > void HomeTheaterFacade::endRadio() {
+
 >     cout << "Shutting down the tuner->.." << endl;
 >     tuner->off();
 >     amp->off();
