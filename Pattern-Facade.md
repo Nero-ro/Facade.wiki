@@ -22,3 +22,14 @@
 * Реализация фасада основана на композиции и делегировании.
 * Для подсистемы можно реализовать несколько фасадов.
 
+##Ссылки на классы паттерна Фасад
+
+[[HomeTheaterFacade|Класс HomeTheaterFacade]]
+[[Amplifer|WikiPage]]
+[[CdPlayer|WikiPage]]
+[[DvdPlayer|WikiPage]]
+[[PopcornPopper|WikiPage]]
+[[Projector|WikiPage]]
+[[Screen|WikiPage]]
+[[TheaterLights|WikiPage]]
+[[Tuner|WikiPage]]
