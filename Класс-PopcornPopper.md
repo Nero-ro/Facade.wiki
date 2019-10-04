@@ -11,8 +11,11 @@
 --------------------------------------------------------------------------------------------------------------------------
 
 > #ifndef POPCORNPOPPER_H
+
 > #define POPCORNPOPPER_H
+
 > #include <QString>
+
 > #include <iostream>
 
 > using namespace std;
