@@ -8,8 +8,11 @@
 ### Полный код Класса Screen (.h): 
 ------------------------------------------------------------------------------------------------------------------------— 
 > #ifndef SCREEN_H
+
 > #define SCREEN_H
+
 > #include <QString>
+
 > #include <iostream>
 
 > using namespace std;
