@@ -16,9 +16,13 @@
 ### Полный код Класса CdPlayer (.h): 
 ------------------------------------------------------------------------------------------------------------------------— 
 > #ifndef CDPLAYER_H
+
 > #define CDPLAYER_H
+
 > #include <QString>
+
 > #include <iostream>
+
 > #include "amplifier.h"
 
 > using namespace std;
