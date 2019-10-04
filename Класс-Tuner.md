@@ -14,9 +14,13 @@
 ### Полный код Класса Tuner (.h): 
 --------------------------------------------------------------------------------------------------------------------------
 > #ifndef TUNER_H
+
 > #define TUNER_H
+
 > #include <QString>
+
 > #include <iostream>
+
 > #include "amplifier.h"
 
 > using namespace std;
