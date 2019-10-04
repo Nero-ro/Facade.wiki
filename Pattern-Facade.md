@@ -25,11 +25,19 @@
 ##Ссылки на классы паттерна Фасад
 
 [[HomeTheaterFacade|Класс HomeTheaterFacade]]
-[[Amplifer|WikiPage]]
-[[CdPlayer|WikiPage]]
-[[DvdPlayer|WikiPage]]
-[[PopcornPopper|WikiPage]]
-[[Projector|WikiPage]]
-[[Screen|WikiPage]]
-[[TheaterLights|WikiPage]]
-[[Tuner|WikiPage]]
+
+[[Amplifer|Класс Amplifer]]
+
+[[CdPlayer|Класс CdPlayer]]
+
+[[DvdPlayer|Класс DvdPlayer]]
+
+[[PopcornPopper|Класс PopcornPopper]]
+
+[[Projector|Класс Projector]]
+
+[[Screen|Класс Screen]]
+
+[[TheaterLights|Класс TheaterLights]]
+
+[[Tuner|Класс Tuner]]
