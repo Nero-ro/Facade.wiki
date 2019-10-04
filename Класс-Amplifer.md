@@ -20,12 +20,17 @@
 --------------------------------------------------------------------------------------------------------------------------
 
 > #ifndef AMPLIFIER_H
+
 > #define AMPLIFIER_H
+
 > #include <QString>
+
 > #include <iostream>
 
 > /*#include "tuner.h"
+
 > #include "dvdplayer.h"
+
 > #include "cdplayer.h"*/
 
 > class Tuner;
