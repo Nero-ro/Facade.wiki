@@ -13,9 +13,13 @@
 ### Полный код Класса Projector (.h): 
 ------------------------------------------------------------------------------------------------------------------------— 
 > #ifndef PROJECTOR_H
+
 > #define PROJECTOR_H
+
 > #include <QString>
+
 > #include <iostream>
+
 > #include "dvdplayer.h"
 
 > using namespace std;
