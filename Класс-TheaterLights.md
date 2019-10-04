@@ -9,8 +9,11 @@
 ### Полный код Класса TheaterLights (.h): 
 ------------------------------------------------------------------------------------------------------------------------— 
 > #ifndef THEATERLIGHTS_H
+
 > #define THEATERLIGHTS_H
+
 > #include <QString>
+
 > #include <iostream>
 
 > using namespace std;
