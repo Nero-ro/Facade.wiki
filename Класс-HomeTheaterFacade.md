@@ -36,14 +36,23 @@
 
 
 > #include <QString>
+
 > #include <iostream>
+
 > #include "amplifier.h"
+
 > #include "tuner.h"
+
 > #include "dvdplayer.h"
+
 > #include "cdplayer.h"
+
 > #include "projector.h"
+
 > #include "screen.h"
+
 > #include "popcornpopper.h"
+
 > #include "theaterlights.h"
 
 
