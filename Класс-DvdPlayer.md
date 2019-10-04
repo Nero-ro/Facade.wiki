@@ -17,9 +17,13 @@
 ### Полный код Класса DvdPlayer (.h): 
 --------------------------------------------------------------------------------------------------------------------------
 > #ifndef DVDPLAYER_H
+
 > #define DVDPLAYER_H
+
 > #include <QString>
+
 > #include <iostream>
+
 > #include "amplifier.h"
 
 > using namespace std;
